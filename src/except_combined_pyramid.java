@@ -4,6 +4,7 @@ public class except_combined_pyramid {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Enter the no. of rows:");
         int n=scanner.nextInt();
+        scanner.close();
         for(int i=0;i<n;i++) {
             for (int k = 1; k <= n - i; k++) {
                 System.out.print("*");

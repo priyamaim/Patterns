@@ -7,6 +7,7 @@ public class character_pyramid {
         char start = scanner.next().charAt(0);
         System.out.print("Enter the ending character: ");
         char end = scanner.next().charAt(0);
+        scanner.close();
         for(char ch=start;ch<=end;ch++){
             for(int c=1;c<=end-ch;c++){
                 System.out.print(" ");
